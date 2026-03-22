@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menraj Gurung — Portfolio</title>
+  <meta name="description" content="Portfolio of Menraj Gurung — BIT student at Informatics College Pokhara, passionate about web development and technology." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧑‍💻</text></svg>" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">MG.</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" onclick="closeMenu()">Home</a>
+    <a href="about.html" onclick="closeMenu()">About</a>
+    <a href="contact.html" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="container hero-content">
+      <!-- Left -->
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Open to Opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Menraj<br>Gurung</span>
+        </h1>
+        <p class="hero-desc">
+          A passionate <strong>BIT student</strong> at Informatics College Pokhara, crafting modern web experiences with HTML, CSS, JavaScript — and always learning more.
+        </p>
+        <div class="hero-btns">
+          <a href="about.html" class="btn btn-primary">About Me ✦</a>
+          <a href="contact.html" class="btn btn-outline">Let's Connect</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">2nd</div>
+            <div class="stat-label">Year BIT</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Tech Skills</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Curiosity</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right / Avatar -->
+      <div class="hero-visual">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <img src="images/avatar.png" alt="Menraj Gurung" class="avatar-photo" />
+            </div>
+          </div>
+          <div class="floating-card floating-card-1">
+            <span class="fc-icon">🎓</span>
+            <span>BIT · 2nd Year</span>
+          </div>
+          <div class="floating-card floating-card-2">
+            <span class="fc-icon">📍</span>
+            <span>Pokhara, Nepal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title fade-up">My <span class="gradient-text">Skill Set</span></h2>
+        <p class="section-subtitle fade-up">Technologies and languages I've been learning and applying through college projects and self-study.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML5</div>
+          <div class="skill-desc">Structuring semantic, accessible web pages with modern HTML5 elements and best practices.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS3</div>
+          <div class="skill-desc">Styling beautiful, responsive layouts using Flexbox, Grid, animations, and modern CSS techniques.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-desc">Adding interactivity and dynamic behavior to web pages using core JavaScript concepts.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-desc">Basic scripting, problem solving, and learning programming fundamentals through Python.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">☕</div>
+          <div class="skill-name">Java</div>
+          <div class="skill-desc">Understanding OOP concepts and core Java programming through college coursework.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="45"></div></div>
+        </div>
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">🤝</div>
+          <div class="skill-name">Always Learning</div>
+          <div class="skill-desc">Committed to continuous growth — exploring new tools, frameworks, and technologies every day.</div>
+          <div class="skill-bar"><div class="skill-fill" data-width="100"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS HIGHLIGHT ── -->
+  <section class="projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title fade-up">Academic <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle fade-up">Hands-on projects built during my BIT studies at Informatics College Pokhara.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card fade-up">
+          <div class="project-img">🗂️</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-title">Personal Portfolio Website</div>
+            <div class="project-desc">A responsive portfolio website showcasing my skills, education, and projects — built from scratch with pure web technologies.</div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up">
+          <div class="project-img">🧮</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Logic</span>
+            </div>
+            <div class="project-title">Python Mini Projects</div>
+            <div class="project-desc">A collection of small Python programs exploring problem solving — calculators, number games, and basic algorithms.</div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up">
+          <div class="project-img">📚</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+            </div>
+            <div class="project-title">Java OOP Exercises</div>
+            <div class="project-desc">Academic exercises covering object-oriented programming principles — classes, inheritance, encapsulation, and polymorphism.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="nav-logo">MG.</div>
+          <p>BIT Student · Informatics College Pokhara · Passionate about web & tech.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.38 7.86 10.9.57.1.78-.25.78-.55v-1.93c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 2.86-.38c.97 0 1.95.13 2.86.38 2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.13v3.16c0 .3.2.66.79.55C20.21 21.38 23.5 17.08 23.5 12 23.5 5.73 18.27.5 12 .5z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.49 2.49 0 0 0 2.5 6a2.49 2.49 0 0 0 2.48 2.5A2.49 2.49 0 0 0 7.46 6a2.49 2.49 0 0 0-2.48-2.5zM2.75 8.98h4.46v12.52H2.75V8.98zm7.15 0h4.27v1.71h.06c.6-1.13 2.06-2.32 4.24-2.32 4.53 0 5.37 2.98 5.37 6.86v7.27h-4.45v-6.45c0-1.54-.03-3.52-2.14-3.52-2.15 0-2.48 1.68-2.48 3.41v6.56H9.9V8.98z"/></svg>
+            </a>
+            <a href="mailto:menraj@example.com" class="social-icon" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Menraj Gurung. Designed & built with ♥</p>
+        <p>Informatics College Pokhara · BIT 2nd Year</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
